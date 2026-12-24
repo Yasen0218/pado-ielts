@@ -6,7 +6,9 @@
 
 **完整一分钟功能介绍视频：[点这里观看 / 下载](https://github.com/Yasen0218/pado-ielts/releases/tag/v1.0)**
 
-**图文使用指南：[WEB_GUIDE.md](WEB_GUIDE.md)**（动图 + 截图 + 功能说明）
+**简单使用指南：[QUICKSTART.md](QUICKSTART.md)**（5 步上手，文字 + 图片）
+
+**详细图文指南：[WEB_GUIDE.md](WEB_GUIDE.md)**（完整功能说明）
 
 这个仓库只做项目介绍、收集市场反馈，**不发布源码，也不提供可下载的程序**。
 所有功能都在上面的线上版使用：剑桥雅思 10–21 阅读 / 听力题库、按 Part 刷题、
