@@ -2,6 +2,8 @@
 
 **在线体验：https://pado-ielts.app.workbuddy.host/?sharecode=QUW3L5YEBI**
 
+**一分钟功能介绍视频：[点这里观看 / 下载](https://github.com/Yasen0218/pado-ielts/releases/tag/v1.0)**
+
 这个仓库只做项目介绍、收集市场反馈，**不发布源码，也不提供可下载的程序**。
 所有功能都在上面的线上版使用：剑桥雅思 10–21 阅读 / 听力题库、按 Part 刷题、
 测试诊断、练习记录、错题复盘、生词本、精读精听和 AI 成绩报告。
