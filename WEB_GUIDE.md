@@ -1,131 +1,131 @@
-# pado EILTS · 图文使用指南（Web Guide）
+# pado EILTS · Web Guide
 
-**在线体验：https://pado-ielts.app.workbuddy.host/?sharecode=QUW3L5YEBI**
+**Try it online: https://pado-ielts.app.workbuddy.host/?sharecode=QUW3L5YEBI**
 
-![pado EILTS 一分钟功能演示](demo.gif)
+![pado EILTS one-minute feature demo](demo.gif)
 
-pado EILTS 是一个纯前端的雅思刷题与诊断网站，所有功能都在线上版使用。本指南用动图、截图和文字说明怎么上手，以及它和普通刷题网站的区别。
-
----
-
-## Quick Start · 快速开始
-
-**要求**：较新版本的 Chrome 或 Edge，能正常访问网络。
-
-**三步开练**：
-
-1. 打开在线体验链接（或下载本仓库后双击 `open-pado.url` / `launch-pado.html` 自动跳转）。
-2. 微信扫码登录。不用注册、不用申请 API Key、不用填任何密钥。
-3. 进「题库浏览」选一本剑桥真题的某个 Part，或直接点「测试」做一次诊断。新账号会建议先做测试，不强制。
-
-![题库浏览与刷题界面](assets/guide/02-bank-exam.png)
-
-> 题库按剑 21 → 剑 10 倒序排列，颜色分层；点进任意 Part 后，左栏是原文、右栏是题目，和真实考试界面一致。
+pado EILTS is a front-end IELTS practice and diagnosis web app. All features run in the hosted version. This guide uses a demo GIF, screenshots, and plain text to show how to get started and how it differs from typical practice sites.
 
 ---
 
-## 为什么和别的网站不一样
+## Quick Start
 
-![和普通雅思刷题站的对比](assets/guide/01-compare.png)
+**Requirements**: a recent version of Chrome or Edge with internet access.
 
-| 常见刷题网站 | pado EILTS |
+**Three steps to begin**:
+
+1. Open the online link above (or download this repository and double-click `open-pado.url` / `launch-pado.html` to be redirected).
+2. Sign in with WeChat QR code. No registration, no API key, no secrets to fill in.
+3. Open **Question Bank** and pick a Cambridge Part, or click **Diagnostic Test** for an assessment. New accounts are suggested to take the test first, but it is optional.
+
+![Question bank and practice screen](assets/guide/02-bank-exam.png)
+
+> The bank is ordered from Cambridge 21 down to Cambridge 10 with color-coded bands. Inside any Part, the passage is on the left and the questions on the right, matching the real exam layout.
+
+---
+
+## How It Differs from Other IELTS Sites
+
+![Comparison with typical IELTS practice sites](assets/guide/01-compare.png)
+
+| Typical practice sites | pado EILTS |
 | --- | --- |
-| 自己申请 API Key，配完才能用 AI | 微信扫码即用 AI，额度由站长承担 |
-| 只有题目和答案，没有原文对照 | 剑 10–21 全套真题 + 听力原音 + 完整原文 |
-| 批改止步于对错，错在哪全靠猜 | 点错题自动定位答案句，AI 逐题讲错因 |
-| 记录只存在当前这台浏览器 | 微信账号跨设备同步记录与生词 |
+| Bring your own API key before using AI | WeChat sign-in unlocks AI immediately; quota covered by the site owner |
+| Questions and answers only, no full passage side by side | Cambridge 10–21 full set + original listening audio + complete passages |
+| Grading stops at right/wrong; you guess why | Click a wrong answer to jump to its answer sentence, with per-question AI explanation |
+| Records stay in one browser | History and vocabulary sync across devices via your WeChat account |
 
 ---
 
-## Features · 功能总览
+## Features
 
-- **题库浏览**：剑雅 10–21 倒序、中文主题标注，按册数 / Test / Part 自由选
-- **刷题**：阅读、听力同屏原文与题目，听力自动播放原音，字号可调，交卷自动批改
-- **全屏复盘**：红绿标对错，点错题左栏自动标出答案句并跳转，保留个人高亮，AI 逐题解析
-- **AI 总分析**：汇总全部历史记录，按题型统计错因，只给「错误原因分析 + 改正方法」
-- **精读 / 精听**：中文主题选篇，无计时沉浸，双击词语 AI 释义，一键开关全篇中文翻译
-- **生词本**：做题时右键单词直接收藏，带原文例句
-- **测试**：6 环节诊断，出估分和薄弱点
-- **账号同步**：微信登录，练习记录与生词本云端跟人走
-
----
-
-## Usage Guide · 功能怎么用
-
-### 1. 刷题与自动批改
-
-![题库浏览与做题](assets/guide/02-bank-exam.png)
-
-1. 进「题库浏览」或「总览」，选剑雅册数、Test、Part。
-2. 做题界面左侧文章、右侧题目；听力进场自动播放原音，右上角 `A` 可调字号。
-3. 交卷后自动批改：整套出分数，单 Part 出正确率。
-4. 做题时**右键任意单词**即可加入生词本，带原文例句；划词仍可高亮、加批注。
-
-### 2. 全屏复盘：看懂每一道错题
-
-![复盘左栏答案句自动标注](assets/guide/03-review.png)
-
-在「练习记录」里点开任意一套，进入全屏复盘：
-
-- 布局和做题时一模一样，左原文右题目，只是把对错用红绿标了出来。
-- **点击错题**，左侧文章会自动给答案句加上橙色标注和 `Qn 答案句` 徽标，并滚动到那一句。
-- 你自己原本划词高亮的部分**完整保留**，不会被覆盖。
-- 底部题号条也能直接跳转，不用一页页翻。
-
-![点题弹出 AI 逐题解析](assets/guide/04-analysis.png)
-
-再点一次题目，右侧弹出 AI 解析：定位原句、为什么会错、具体怎么改。解析面板靠右显示，不挡住左边的答案句。
-
-### 3. AI 历史总分析
-
-![全部历史记录的 AI 诊断](assets/guide/05-diagnosis.png)
-
-「练习记录」页面里的 **pado 诊断** 汇总你**全部历史记录**：
-
-- 按题型统计累计正确率与错题数，排序找出最大失分源。
-- 每个错因给专属的「原因」和「改法」，不重复套话。
-- 不堆卷名、书号、题号这些位置描述，只讲对练习有用的内容。
-
-AI 额度由站长承担：每人前 30 次用标准模型，超出后自动切免费模型，每天上限 100 次。
-
-### 4. 精读精听与右键生词
-
-![精读精听与生词本](assets/guide/06-intensive.png)
-
-进「更多 → 精读 / 精听」：
-
-- 每篇用中文主题概括（如「塔斯马尼亚虎」「音乐的天赋」），挑感兴趣的内容读。
-- 取消计时器，沉浸式阅读；**双击词语**由 AI 解释含义，一键开关全篇中文翻译。
-- 做题或精读时**右键单词**，直接收进生词本，自动带原文例句。
-
-### 5. 微信登录与跨设备同步
-
-![微信登录与云端同步](assets/guide/07-sync.png)
-
-- 微信扫码登录只做两件事：解锁免密钥 AI，以及把练习记录、生词本同步到云端。
-- 同一微信号在电脑、手机打开同一个线上链接，记录跟人走，不依赖浏览器本地存储。
+- **Question bank**: Cambridge 10–21 in reverse order, Chinese topic labels, filter by book / Test / Part
+- **Practice**: passage and questions side by side for Reading and Listening, auto-play audio, adjustable font size, automatic grading on submit
+- **Full-screen review**: green/red marking, click a wrong question to highlight and scroll to its answer sentence, personal highlights preserved, AI explanation per question
+- **AI overall diagnosis**: aggregates all history, groups mistakes by question type, outputs only error causes and concrete fixes
+- **Intensive reading / listening**: Chinese topic labels, no timer, double-click word lookup, one-click full Chinese translation
+- **Vocabulary notebook**: right-click any word while answering to save it with its original sentence
+- **Diagnostic test**: 6-step assessment with an estimated band score and weak areas
+- **Account sync**: WeChat sign-in, practice history and vocabulary synced in the cloud
 
 ---
 
-## FAQ · 常见问题
+## Usage Guide
 
-**需要自己配置 API Key 吗？**
-不需要。微信扫码登录即可使用 AI，额度由站长承担。
+### 1. Practicing and automatic grading
 
-**为什么下载这个仓库后双击 `index.html` 不能直接用？**
-云端登录接口在服务端校验 Origin，GitHub Pages / `127.0.0.1` / `file://` 都会被拒绝，而且仓库里不含源码和题库。仓库只提供介绍、启动器和反馈入口，所有功能统一在线上版使用。
+![Question bank and practice](assets/guide/02-bank-exam.png)
 
-**换设备或清缓存后记录会丢吗？**
-微信登录状态下练习记录和生词会同步到云端；设置页也支持导出 / 导入完整 JSON 备份。
+1. Open **Question Bank** or **Overview** and pick a Cambridge book, Test, and Part.
+2. Passage on the left, questions on the right. Listening audio plays automatically; use `A` in the top right to adjust font size.
+3. Submit for automatic grading: full tests give a band score, single Parts give an accuracy rate.
+4. **Right-click any word** to add it to your vocabulary notebook with the original sentence. Highlighting and notes still work as usual.
 
-**每天 AI 用完了怎么办？**
-前 30 次标准模型，之后自动切免费模型，每天总上限 100 次，次日恢复。
+### 2. Full-screen review: understanding every mistake
 
-**题目有错或想要新功能去哪反馈？**
-直接在本仓库提 [Issue](https://github.com/Yasen0218/pado-ielts/issues)。
+![Answer sentence highlighted in the left passage](assets/guide/03-review.png)
+
+Open any finished set from **Practice History** to enter full-screen review:
+
+- Same layout as the practice screen, with right/wrong marked in green/red.
+- **Click a wrong question**: the answer sentence in the left passage gets an orange highlight and a `Qn Answer` badge, and the page scrolls to it.
+- Your own highlights are **fully preserved** and never overwritten.
+- The question-number bar at the bottom lets you jump directly without scrolling.
+
+![Per-question AI explanation panel](assets/guide/04-analysis.png)
+
+Click the question again for the AI panel: the exact source sentence, why you got it wrong, and what to do next time. The panel sits on the right and does not cover the highlighted sentence on the left.
+
+### 3. AI diagnosis of all history
+
+![Overall AI diagnosis across all practice records](assets/guide/05-diagnosis.png)
+
+**pado Diagnosis** on the Practice History page aggregates **all** your records:
+
+- Cumulative accuracy and mistake counts by question type, sorted to surface the biggest loss area.
+- Each cause comes with its own "Cause" and "Fix" — not a repeated generic line.
+- No book titles, test numbers, or question IDs; only what helps you improve.
+
+AI quota is covered by the site owner: first 30 calls use the standard model, then automatically switch to a free model, with a daily cap of 100 calls.
+
+### 4. Intensive reading / listening and right-click vocabulary
+
+![Intensive reading and vocabulary notebook](assets/guide/06-intensive.png)
+
+Go to **More → Intensive Reading / Listening**:
+
+- Each passage has a Chinese topic summary (e.g. "Tasmanian Tiger", "Musical Talent") — pick what interests you.
+- No timer, for distraction-free reading. **Double-click a word** for AI definition; toggle **full Chinese translation** with one click.
+- **Right-click a word** during practice or intensive reading to save it to your vocabulary notebook with the source sentence.
+
+### 5. WeChat sign-in and cross-device sync
+
+![WeChat sign-in and cloud sync](assets/guide/07-sync.png)
+
+- WeChat QR sign-in does two things: unlocks keyless AI, and syncs practice history and vocabulary to the cloud.
+- Open the same hosted link on your computer and phone with the same WeChat account — your records follow you, independent of browser-local storage.
 
 ---
 
-## 版权与反馈
+## FAQ
 
-版权与授权声明见 [LICENSE](LICENSE)。剑桥雅思真题相关内容的版权归原权利方所有；如你是版权方并希望移除相关内容，请通过 Issue 联系，会立即处理。
+**Do I need to configure my own API key?**
+No. Sign in with WeChat and use AI directly; the quota is covered by the site owner.
+
+**Why can't I just double-click `index.html` after downloading this repository?**
+The cloud sign-in API validates the Origin on the server side, so GitHub Pages, `127.0.0.1`, and `file://` are all rejected. The repository also contains no source code or question bank. It only provides the introduction, launchers, guides, and feedback entry point; all features live in the hosted app.
+
+**Will I lose my records if I change devices or clear my cache?**
+No. With WeChat sign-in, history and vocabulary sync to the cloud. Settings also supports exporting and importing a full JSON backup.
+
+**What happens when the daily AI quota runs out?**
+The first 30 calls use the standard model, then it automatically switches to a free model, with a total daily cap of 100 calls that resets the next day.
+
+**Where do I report a question error or request a feature?**
+Open an [Issue](https://github.com/Yasen0218/pado-ielts/issues) in this repository.
+
+---
+
+## License & Feedback
+
+See [LICENSE](LICENSE) for rights and licensing. Cambridge IELTS exam materials remain the copyright of their respective rights holders. If you are a rights holder and want material removed, contact us via Issue and it will be handled immediately.

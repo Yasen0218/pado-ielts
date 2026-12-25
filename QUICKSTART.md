@@ -1,76 +1,76 @@
-# pado EILTS 简单使用指南
+# pado EILTS · Quick Start Guide
 
-打开网站：https://pado-ielts.app.workbuddy.host/?sharecode=QUW3L5YEBI
+Open the site: https://pado-ielts.app.workbuddy.host/?sharecode=QUW3L5YEBI
 
-不用注册，不用配 API，微信扫一下就能用。
-
----
-
-## 第 1 步：打开网站，微信登录
-
-点上面的链接（或下载本仓库后双击 `open-pado.url`），用微信扫码登录。
-
-登录后可解锁 AI 功能，练习记录和生词也会自动同步，换手机、换电脑都在。
+No registration. No API key. Just scan with WeChat and start practicing.
 
 ---
 
-## 第 2 步：选一套题开始做
+## Step 1: Open the site and sign in
 
-点顶栏「题库浏览」，选剑雅 10–21 里的一本、一套、一个 Part，点进去就能做。
+Open the link above (or download this repository and double-click `open-pado.url`), then sign in with WeChat QR code.
 
-左边是文章、右边是题目；听力会自动播放原音，右上角 `A` 可以调字号。
-
-![选书和做题界面](assets/guide/02-bank-exam.png)
-
-做完点「交卷」，系统自动批改：整套出分数，单 Part 出正确率。
-
-**小技巧**：做题时右键任意单词，直接收进生词本。划词高亮、加批注也照旧能用。
+Signing in unlocks AI features and automatically syncs your practice history and vocabulary across phone and computer.
 
 ---
 
-## 第 3 步：看错题复盘
+## Step 2: Pick a practice and start
 
-点顶栏「练习记录」，点开刚才做的那套，进入全屏复盘。
+Click **Question Bank** in the top bar, choose a Cambridge IELTS 10–21 book, a Test, and a Part, then open it.
 
-- 绿色是对、红色是错，和做题界面一样左右对照。
-- **点一下红色错题**，左边文章会自动标出答案句并跳过去，你自己画的高亮也都留着。
+The passage is on the left and the questions on the right. Listening audio plays automatically; use `A` in the top right to adjust font size.
 
-![点错题自动定位答案句](assets/guide/03-review.png)
+![Question bank and practice screen](assets/guide/02-bank-exam.png)
 
-- **再点一下这道题**，右侧弹出 AI 讲解：这句话为什么是答案、你为什么错、下次怎么改。
+Click **Submit** when done. Full tests give a band score; single Parts give an accuracy rate.
 
-![逐题 AI 解析](assets/guide/04-analysis.png)
-
----
-
-## 第 4 步：看自己整体哪里弱
-
-在「练习记录」往下滑，有 **pado 诊断**，汇总你做过的**全部题目**。
-
-它不列卷名题号，只告诉你：哪类题型错得最多、为什么会错、具体怎么改。
-
-![全部记录的总分析](assets/guide/05-diagnosis.png)
+**Tip**: right-click any word while answering to save it to your vocabulary notebook. Text highlighting and notes still work as usual.
 
 ---
 
-## 第 5 步：不想刷题时，读点文章
+## Step 3: Review your mistakes
 
-点顶栏「更多」，是精读 / 精听。每篇都有中文主题（比如「塔斯马尼亚虎」），挑感兴趣的读，没有计时器。
+Click **Practice History** in the top bar and open the set you just finished for full-screen review.
 
-- **双击单词**：AI 解释意思。
-- 一键开关**全文中文翻译**。
-- 右键单词照样收进生词本。
+- Green = correct, red = wrong, in the same side-by-side layout as the practice screen.
+- **Click a red (wrong) question**: the answer sentence in the left passage is highlighted and scrolled into view. Your own highlights stay intact.
 
-![精读精听与生词本](assets/guide/06-intensive.png)
+![Click a wrong question to locate its answer sentence](assets/guide/03-review.png)
+
+- **Click the question again**: an AI explanation opens on the right — why that sentence is the answer, why you got it wrong, and how to fix it.
+
+![Per-question AI explanation](assets/guide/04-analysis.png)
 
 ---
 
-## 常见问题
+## Step 4: See your overall weak spots
 
-**要充钱、要配 API 吗？** 不要。微信扫码直接用，AI 额度由站长承担（前 30 次标准模型，之后自动切免费，每天上限 100 次）。
+Scroll down on **Practice History** to **pado Diagnosis**, which summarizes **all** your answers.
 
-**换电脑记录还在吗？** 在。同一个微信号登录，记录和生词自动同步。
+No book names or question numbers — it just tells you which question types cost you the most, why, and what to do about it.
 
-**题目有错、想要新功能？** 来这个 GitHub 仓库提 Issue 就行。
+![Overall AI diagnosis of all history](assets/guide/05-diagnosis.png)
 
-更详细的图文说明见 [WEB_GUIDE.md](WEB_GUIDE.md)。
+---
+
+## Step 5: Take a break and read
+
+Click **More** in the top bar for Intensive Reading / Listening. Each passage has a Chinese topic label (e.g. "Tasmanian Tiger"), so pick something you find interesting. No timer.
+
+- **Double-click a word**: AI explains its meaning.
+- Toggle **full Chinese translation** with one click.
+- Right-click a word to save it to your vocabulary notebook as usual.
+
+![Intensive reading and vocabulary notebook](assets/guide/06-intensive.png)
+
+---
+
+## FAQ
+
+**Do I need to pay or configure an API key?** No. Sign in with WeChat and use AI directly; the quota is covered by the site owner (first 30 calls use the standard model, then free model, 100 calls per day).
+
+**Will my records survive if I switch devices?** Yes. Sign in with the same WeChat account and your history and vocabulary sync automatically.
+
+**Found a question error or want a feature?** Open an [Issue](https://github.com/Yasen0218/pado-ielts/issues) in this repository.
+
+For the full walkthrough, see [WEB_GUIDE.md](WEB_GUIDE.md).

@@ -1,13 +1,20 @@
-版权所有 © 2026 pado 项目作者。保留所有权利。
+Copyright © 2026 pado Project Author. All Rights Reserved.
 
-本仓库中的源代码、界面设计、题库结构化数据与文档，未经作者书面许可，
-不得复制、修改、合并、发布、分发、再许可、出售，或用于任何商业产品与服务，
-也不得删除或更改本声明及代码中的出处标注。
+Any source code, UI design, structured question-bank data, documentation, media,
+and other materials in this repository may not be copied, modified, merged,
+published, distributed, sublicensed, sold, or used in any commercial product or
+service without the author's prior written permission, nor may this notice or
+any attribution within the materials be removed or altered.
 
-允许：在 GitHub 上浏览、Star、提交 Issue 反馈；为个人学习阅读源码。
-不允许：把本仓库或其任何部分当作自己的产品发布、销售或对外提供服务。
+Permitted: browsing, starring, and opening Issues for feedback on GitHub;
+reading the materials for personal study.
 
-剑桥雅思真题 PDF、音频、整页扫描图不在本仓库中。题库文本仅供个人学习交流，
-相关版权归原权利方所有。版权方联系后我们会立即处理。
+Not permitted: publishing, selling, or offering this repository or any part of
+it as your own product or service.
 
-联系方式：本仓库 Issue。
+Cambridge IELTS PDFs, audio files, and full-page scans are not included in this
+repository. Question-bank text is for personal study and discussion only; all
+related copyrights belong to their respective rights holders. Rights holders
+may contact the author via Issue for immediate removal.
+
+Contact: Issues in this repository.

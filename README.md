@@ -1,68 +1,64 @@
-# pado EILTS · 雅思刷题与诊断
+# pado EILTS · IELTS Practice & Diagnosis
 
-**在线体验：https://pado-ielts.app.workbuddy.host/?sharecode=QUW3L5YEBI**
+**Try it online: https://pado-ielts.app.workbuddy.host/?sharecode=QUW3L5YEBI**
 
-![pado EILTS 功能演示](demo.gif)
+![pado EILTS feature demo](demo.gif)
 
-**完整一分钟功能介绍视频：[点这里观看 / 下载](https://github.com/Yasen0218/pado-ielts/releases/tag/v1.0)**
+**One-minute feature video: [Watch / Download](https://github.com/Yasen0218/pado-ielts/releases/tag/v1.0)**
 
-**简单使用指南：[QUICKSTART.md](QUICKSTART.md)**（5 步上手，文字 + 图片）
+**Quick Start Guide: [QUICKSTART.md](QUICKSTART.md)** (5 steps, text + screenshots)
 
-**详细图文指南：[WEB_GUIDE.md](WEB_GUIDE.md)**（完整功能说明）
+**Full Web Guide: [WEB_GUIDE.md](WEB_GUIDE.md)** (complete feature walkthrough)
 
-## 下载资料
+## Downloads
 
-- **一键下载整套资料（ZIP）**：https://github.com/Yasen0218/pado-ielts/archive/refs/heads/main.zip
-- **下载一分钟介绍视频（MP4）**：https://github.com/Yasen0218/pado-ielts/releases/download/v1.0/pado-intro.mp4
+- **Download all repository materials (ZIP)**: https://github.com/Yasen0218/pado-ielts/archive/refs/heads/main.zip
+- **Download the one-minute intro video (MP4)**: https://github.com/Yasen0218/pado-ielts/releases/download/v1.0/pado-intro.mp4
 
-这个仓库只做项目介绍、收集市场反馈，**不发布源码，也不提供可下载的程序**。
-所有功能都在上面的线上版使用：剑桥雅思 10–21 阅读 / 听力题库、按 Part 刷题、
-测试诊断、练习记录、错题复盘、生词本、精读精听和 AI 成绩报告。
+This repository is for project introduction and feedback only. **No source code and no downloadable application are published here.**
+All features are available in the hosted web app linked above: Cambridge IELTS 10–21 Reading and Listening question bank, practice by Part, diagnostic tests, practice history, full-screen mistake review, vocabulary notebook, intensive reading/listening, and AI score reports.
 
-## 一键打开
+## One-Click Launch
 
-下载本仓库后，双击启动器即可直接打开线上版，不启动任何本地服务：
+After downloading this repository, double-click a launcher to open the hosted web app directly — no local server is started:
 
-- **Windows**：双击 `open-pado.url`，系统默认浏览器直接打开线上版。
-- **macOS / Linux / 任意浏览器**：双击 `launch-pado.html`，自动跳转到线上版。
+- **Windows**: double-click `open-pado.url` to open the hosted app in your default browser.
+- **macOS / Linux / any browser**: double-click `launch-pado.html` to be redirected to the hosted app.
 
-两个启动器只包含一个线上网址，不含源码、题库或本地运行脚本。
+Both launchers contain only the hosted URL. They include no source code, question bank, or local runtime scripts.
 
-## 怎么用
+## How to Start
 
-1. 打开在线体验链接，或双击上面的启动器。
-2. 微信扫码登录。不用注册、不用配 API、不用填 Key。
-3. 直接开始刷题。新账号会建议先做一次测试，不强制。
+1. Open the online link above, or double-click one of the launchers.
+2. Sign in with WeChat QR code. No registration, no API key, no setup.
+3. Start practicing. New accounts are suggested to take a diagnostic test first, but it is optional.
 
-## 为什么仓库里没有源码
+## Why There Is No Source Code Here
 
-线上版已经开放，任何人都能访问。GitHub 副本无法复用线上登录态，
-云端接口在服务端校验 Origin，GitHub Pages / `127.0.0.1` / `file://` 都会被拒绝。
-再放一份源码只会让人下载后卡在登录这一步，没有实际意义。
+The hosted app is already open to anyone. A GitHub copy cannot reuse the hosted sign-in session: the cloud API validates the Origin on the server side, so GitHub Pages, `127.0.0.1`, and `file://` are all rejected.
+Publishing the source here would only leave people stuck at sign-in after downloading it.
 
-所以这里只保留介绍和反馈入口，避免产生「这是一个可以本地运行的独立产品」的误解。
+This repository keeps only the introduction, launchers, guides, and feedback entry point, so nobody mistakes it for a self-contained local product.
 
-## 功能概览
+## Feature Overview
 
-- 总览：阅读 Part 1–3 / 听力 Part 1–4，浏览题库或随机练习
-- 题库浏览：按 Part 过滤，中文主题标注
-- 测试：6 环节诊断，出估分和薄弱点
-- 练习记录：阅读 / 听力分科统计卡、PART / 题型正确率、AI 综合诊断
-- 精读 / 精听：中文主题、全文翻译开关、双击词语 AI 释义、右键单词收生词
-- 听力：进场自动播放原音、全屏复盘、红绿标注；点错题自动在左栏标注答案句并跳转，保留个人高亮，AI 逐题讲错因
-- AI 诊断：汇总全部历史记录，按题型统计错因，只输出错误原因分析与改正方法
-- 账号：微信扫码登录，练习记录与生词本跨设备同步，AI 额度由站长承担
+- **Overview**: Reading Part 1–3 / Listening Part 1–4, browse the bank or practice randomly
+- **Question bank**: filter by Part, with Chinese topic labels
+- **Diagnostic test**: 6-step assessment with an estimated band score and weak areas
+- **Practice history**: Reading / Listening stat cards, Part and question-type accuracy, AI overall diagnosis
+- **Intensive reading / listening**: Chinese topic labels, full translation toggle, double-click word lookup, right-click to save vocabulary
+- **Listening**: auto-plays audio on entry, full-screen review, green/red marking; clicking a wrong answer highlights and scrolls to the answer sentence in the left passage, keeping your own highlights, with AI explanation per question
+- **AI diagnosis**: aggregates all history, groups mistakes by question type, and outputs only error causes and concrete fixes
+- **Account**: WeChat sign-in, practice history and vocabulary synced across devices, AI quota covered by the site owner
 
-## AI 额度
+## AI Quota
 
-AI 解析和云存储原音的额度由站长承担。每人每天：前 30 次标准模型，
-之后自动切免费模型，上限 100 次。
+AI explanations and cloud audio storage are covered by the site owner. Per user per day: the first 30 calls use the standard model, then automatically switch to a free model, with a daily cap of 100 calls.
 
-## 反馈
+## Feedback
 
-使用中的问题、建议、题目错误，直接在本仓库提 Issue。
+Report bugs, suggestions, or question errors by opening an [Issue](https://github.com/Yasen0218/pado-ielts/issues) in this repository.
 
-## 版权
+## License & Copyright
 
-版权与授权声明见 `LICENSE`。剑桥雅思真题相关内容的版权归原权利方所有；
-如你是版权方并希望移除相关内容，请通过 Issue 联系，会立即处理。
+See [LICENSE](LICENSE) for rights and licensing. Cambridge IELTS exam materials remain the copyright of their respective rights holders. If you are a rights holder and want material removed, contact us via Issue and it will be handled immediately.
